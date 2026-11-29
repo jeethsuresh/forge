@@ -1,0 +1,30 @@
+{
+  "name": "Forge",
+  "slug": "forge",
+  "repository": "https://github.com/jeethsuresh/forge",
+  "canonical": "https://jeethsuresh.github.io/forge/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "9e49c8559a7131f40df2ff1c0862e13f1b05ee49",
+  "pcr_role": "none",
+  "provided_protocols": [],
+  "consumed_protocols": [],
+  "registry_api_version": null,
+  "interfaces": [
+    [
+      "Git smart HTTP / optional SSH",
+      "Hosted repositories support authenticated push and pull."
+    ],
+    [
+      "HTTP Ops API",
+      "Machine-readable discovery, project operations and deployment controls under /api/ops."
+    ],
+    [
+      "MCP JSON-RPC",
+      "Authenticated agent access through /api/ops/mcp."
+    ],
+    [
+      "Docker & Forgefile",
+      "Build, test and deployment execution defined per project."
+    ]
+  ]
+}
